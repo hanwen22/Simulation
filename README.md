@@ -37,3 +37,52 @@ Combines Panel A and Panel B into a single publication figure and complete the w
 ## Files
 input: plot_figure_AB.R RDA/part1_panelA_data.RDA | Panel A data RDA/part1_hpc_results_1.RDA 20.RDA
 output: Figure_AB_combined.pdf
+
+# 11.28(22:50) Part two panelA
+
+Let me clarify at the beginning that there was an error in the date mentioned in the readme yesterday. The actual date is 11.27.
+# Part Two: Neutral Model of an Ecological Community
+
+This project uses an individual-based neutral model to simulate changes in species richness within an ecological community.
+
+Panel A compares two initial community structures:
+- Maximum initial richness: each individual belongs to a different species.
+- Minimum initial richness: all individuals belong to the same species.
+
+The simulation records species richness over time and produces a time-series plot comparing the two initial conditions.
+
+## Requirements
+
+- R
+
+## Parameters
+
+The default simulation parameters are:
+
+- Community size (J): 100 individuals
+- Simulation duration (T): 200 generations
+- Speciation rate (nu): 0.1
+
+These parameters can be changed at the beginning of the R script.
+
+## How to run
+
+Set the working directory to the project root (Simulation), then run:
+
+R:
+source("code/part2_panelA.R")
+
+Alternatively, run the script from the terminal:
+
+bash:
+Rscript code/part2_panelA.R
+
+
+## Outputs
+
+The script generates:
+
+- results/part2_panelA.pdf: species richness time-series plot.
+- RDA/part2_panelA_data.RDA: saved simulation data for later use.
+
+I use AI to assist me in writing the required code and the readme.
