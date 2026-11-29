@@ -86,3 +86,29 @@ The script generates:
 - RDA/part2_panelA_data.RDA: saved simulation data for later use.
 
 I use AI to assist me in writing the required code and the readme.
+
+# 11.29（20:00）： part two panelB
+Today I completed Panel B of Part Two. I reused the neutral model functions from Panel A and added functions to calculate species abundance octaves and collect community data at dynamic equilibrium.
+
+The simulation used a burn-in period of 500 generations, followed by 1000 generations of data collection. I calculated the average octave distribution for both initial community conditions and plotted the results as a bar chart.
+
+The mean species richness was 26.250 for maximum initial richness and 26.471 for minimum initial richness. The two average abundance distributions were very similar.
+
+
+How to run
+
+Set the working directory to the project root, then run:
+
+source("code/part2_panelB.R")
+
+Alternatively, run each script from the terminal:
+
+Rscript code/part2_panelB.R
+
+Outputs
+
+results/part2_panelB.pdf: species abundance distribution.
+
+RDA/part2_panelB_data.RDA: Panel B simulation data.
+
+I use AI to assist me in writing the required code and the readme.
