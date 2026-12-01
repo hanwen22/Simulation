@@ -112,3 +112,10 @@ results/part2_panelB.pdf: species abundance distribution.
 RDA/part2_panelB_data.RDA: Panel B simulation data.
 
 I use AI to assist me in writing the required code and the readme.
+
+# 12.1（12:09）：part two 
+Today, I combined Figure A and Figure B into a two-graph combined chart for the second part. Figure A shows the change of species richness over time under two different initial conditions, while Figure B compares the differences in the average species abundance distribution under the dynamic equilibrium state.
+
+I checked the final PDF file and confirmed that both graphs were displayed correctly. I also prepared the chart description text and explanatory content to interpret the phenomenon of species richness convergence and similar abundance distribution.
+Moreover, I found that the PDF file I submitted for part 1 was not correct. I changed it to a PDF file. 
+Artificial intelligence was used to assist in organizing the final chart and writing the readme.
