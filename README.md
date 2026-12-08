@@ -119,3 +119,9 @@ Today, I combined Figure A and Figure B into a two-graph combined chart for the 
 I checked the final PDF file and confirmed that both graphs were displayed correctly. I also prepared the chart description text and explanatory content to interpret the phenomenon of species richness convergence and similar abundance distribution.
 Moreover, I found that the PDF file I submitted for part 1 was not correct. I changed it to a PDF file. 
 Artificial intelligence was used to assist in organizing the final chart and writing the readme.
+
+# 12.8 part three
+Today, I have completed the general topic selection for Part 3. My direction is: "How does habitat loss affect species richness and extinction risk in an individual-based ecological community?" And I was provided with three ideas by the AI.Specifically: 1. How does the number of species in the community change after the reduction of habitat area? 
+2. Will the rate of habitat loss affect species extinction? 
+3. Do communities with different initial species richness have different resistance capabilities to habitat loss?
+Tomorrow, I will continue with Part 3 in the same direction as today.
