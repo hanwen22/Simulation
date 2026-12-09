@@ -125,3 +125,36 @@ Today, I have completed the general topic selection for Part 3. My direction is:
 2. Will the rate of habitat loss affect species extinction? 
 3. Do communities with different initial species richness have different resistance capabilities to habitat loss?
 Tomorrow, I will continue with Part 3 in the same direction as today.
+
+# 12.9 part three
+# Part 3 - Spatial Ecological Model
+
+## Work completed (9 December 2026)
+
+Today, I developed the spatial ecological model for Part 3.
+
+The model includes:
+- Initialisation of a spatial community on a two-dimensional grid.
+- Local reproduction and dispersal between neighbouring cells.
+- Speciation, where offspring can either inherit the parent's species or form a new species.
+- Habitat loss under three conditions: no habitat loss, gradual habitat loss and abrupt habitat loss.
+- Measurement of species richness, occupied cells and extinction of initial species.
+
+I also updated the model to record the species actually present in the initial community and corrected the model testing functions.
+
+## Testing
+
+The model was tested using a smaller 10 × 10 grid. The tests checked community initialisation, spatial reproduction and habitat removal.
+
+All basic model tests passed. A small gradual habitat-loss simulation was also completed successfully.
+
+## Files
+
+- `code/part3_model.R`: Main spatial model and testing functions.
+
+## Next steps
+
+- Finalise the experimental design.
+- Run repeated simulations under different habitat-loss conditions.
+- Analyse the results and produce figures for the report.
+I use AI to refine the code and write the README.
