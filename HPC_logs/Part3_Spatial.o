@@ -1,0 +1,336 @@
+===== Task 1 =====
+Part 3 started
+Array task: 1
+Job ID: 145258[1].pbs-8
+Start time: Thu 10 Dec 01:09:41 GMT 2026
+All basic spatial model tests passed.
+Task: 1 
+Condition: Control 
+Replicates: 1 - 10 
+Running condition Control - replicate 1 - seed 1001 
+Running condition Control - replicate 2 - seed 1002 
+Running condition Control - replicate 3 - seed 1003 
+Running condition Control - replicate 4 - seed 1004 
+Running condition Control - replicate 5 - seed 1005 
+Running condition Control - replicate 6 - seed 1006 
+Running condition Control - replicate 7 - seed 1007 
+Running condition Control - replicate 8 - seed 1008 
+Running condition Control - replicate 9 - seed 1009 
+Running condition Control - replicate 10 - seed 1010 
+Saved: RDA/part3_batch_01.rds 
+Completed task: 1 
+End time: Thu 10 Dec 01:15:03 GMT 2026
+Exit status: 0
+
+===== Task 2 =====
+Part 3 started
+Array task: 2
+Job ID: 145258[2].pbs-8
+Start time: Thu 10 Dec 01:14:12 GMT 2026
+All basic spatial model tests passed.
+Task: 2 
+Condition: Control 
+Replicates: 11 - 20 
+Running condition Control - replicate 11 - seed 1011 
+Running condition Control - replicate 12 - seed 1012 
+Running condition Control - replicate 13 - seed 1013 
+Running condition Control - replicate 14 - seed 1014 
+Running condition Control - replicate 15 - seed 1015 
+Running condition Control - replicate 16 - seed 1016 
+Running condition Control - replicate 17 - seed 1017 
+Running condition Control - replicate 18 - seed 1018 
+Running condition Control - replicate 19 - seed 1019 
+Running condition Control - replicate 20 - seed 1020 
+Saved: RDA/part3_batch_02.rds 
+Completed task: 2 
+End time: Thu 10 Dec 01:22:04 GMT 2026
+Exit status: 0
+
+===== Task 3 =====
+Part 3 started
+Array task: 3
+Job ID: 145258[3].pbs-8
+Start time: Thu 10 Dec 01:14:13 GMT 2026
+All basic spatial model tests passed.
+Task: 3 
+Condition: 75_Gradual 
+Replicates: 1 - 10 
+Running condition 75_Gradual - replicate 1 - seed 1001 
+Running condition 75_Gradual - replicate 2 - seed 1002 
+Running condition 75_Gradual - replicate 3 - seed 1003 
+Running condition 75_Gradual - replicate 4 - seed 1004 
+Running condition 75_Gradual - replicate 5 - seed 1005 
+Running condition 75_Gradual - replicate 6 - seed 1006 
+Running condition 75_Gradual - replicate 7 - seed 1007 
+Running condition 75_Gradual - replicate 8 - seed 1008 
+Running condition 75_Gradual - replicate 9 - seed 1009 
+Running condition 75_Gradual - replicate 10 - seed 1010 
+Saved: RDA/part3_batch_03.rds 
+Completed task: 3 
+End time: Thu 10 Dec 01:22:04 GMT 2026
+Exit status: 0
+
+===== Task 4 =====
+Part 3 started
+Array task: 4
+Job ID: 145258[4].pbs-8
+Start time: Thu 10 Dec 01:04:28 GMT 2026
+All basic spatial model tests passed.
+Task: 4 
+Condition: 75_Gradual 
+Replicates: 11 - 20 
+Running condition 75_Gradual - replicate 11 - seed 1011 
+Running condition 75_Gradual - replicate 12 - seed 1012 
+Running condition 75_Gradual - replicate 13 - seed 1013 
+Running condition 75_Gradual - replicate 14 - seed 1014 
+Running condition 75_Gradual - replicate 15 - seed 1015 
+Running condition 75_Gradual - replicate 16 - seed 1016 
+Running condition 75_Gradual - replicate 17 - seed 1017 
+Running condition 75_Gradual - replicate 18 - seed 1018 
+Running condition 75_Gradual - replicate 19 - seed 1019 
+Running condition 75_Gradual - replicate 20 - seed 1020 
+Saved: RDA/part3_batch_04.rds 
+Completed task: 4 
+End time: Thu 10 Dec 01:09:33 GMT 2026
+Exit status: 0
+
+===== Task 5 =====
+Part 3 started
+Array task: 5
+Job ID: 145258[5].pbs-8
+Start time: Thu 10 Dec 01:11:25 GMT 2026
+All basic spatial model tests passed.
+Task: 5 
+Condition: 75_Abrupt 
+Replicates: 1 - 10 
+Running condition 75_Abrupt - replicate 1 - seed 1001 
+Running condition 75_Abrupt - replicate 2 - seed 1002 
+Running condition 75_Abrupt - replicate 3 - seed 1003 
+Running condition 75_Abrupt - replicate 4 - seed 1004 
+Running condition 75_Abrupt - replicate 5 - seed 1005 
+Running condition 75_Abrupt - replicate 6 - seed 1006 
+Running condition 75_Abrupt - replicate 7 - seed 1007 
+Running condition 75_Abrupt - replicate 8 - seed 1008 
+Running condition 75_Abrupt - replicate 9 - seed 1009 
+Running condition 75_Abrupt - replicate 10 - seed 1010 
+Saved: RDA/part3_batch_05.rds 
+Completed task: 5 
+End time: Thu 10 Dec 01:17:31 GMT 2026
+Exit status: 0
+
+===== Task 6 =====
+Part 3 started
+Array task: 6
+Job ID: 145258[6].pbs-8
+Start time: Thu 10 Dec 01:16:29 GMT 2026
+All basic spatial model tests passed.
+Task: 6 
+Condition: 75_Abrupt 
+Replicates: 11 - 20 
+Running condition 75_Abrupt - replicate 11 - seed 1011 
+Running condition 75_Abrupt - replicate 12 - seed 1012 
+Running condition 75_Abrupt - replicate 13 - seed 1013 
+Running condition 75_Abrupt - replicate 14 - seed 1014 
+Running condition 75_Abrupt - replicate 15 - seed 1015 
+Running condition 75_Abrupt - replicate 16 - seed 1016 
+Running condition 75_Abrupt - replicate 17 - seed 1017 
+Running condition 75_Abrupt - replicate 18 - seed 1018 
+Running condition 75_Abrupt - replicate 19 - seed 1019 
+Running condition 75_Abrupt - replicate 20 - seed 1020 
+Saved: RDA/part3_batch_06.rds 
+Completed task: 6 
+End time: Thu 10 Dec 01:20:34 GMT 2026
+Exit status: 0
+
+===== Task 7 =====
+Part 3 started
+Array task: 7
+Job ID: 145258[7].pbs-8
+Start time: Thu 10 Dec 01:28:42 GMT 2026
+All basic spatial model tests passed.
+Task: 7 
+Condition: 50_Gradual 
+Replicates: 1 - 10 
+Running condition 50_Gradual - replicate 1 - seed 1001 
+Running condition 50_Gradual - replicate 2 - seed 1002 
+Running condition 50_Gradual - replicate 3 - seed 1003 
+Running condition 50_Gradual - replicate 4 - seed 1004 
+Running condition 50_Gradual - replicate 5 - seed 1005 
+Running condition 50_Gradual - replicate 6 - seed 1006 
+Running condition 50_Gradual - replicate 7 - seed 1007 
+Running condition 50_Gradual - replicate 8 - seed 1008 
+Running condition 50_Gradual - replicate 9 - seed 1009 
+Running condition 50_Gradual - replicate 10 - seed 1010 
+Saved: RDA/part3_batch_07.rds 
+Completed task: 7 
+End time: Thu 10 Dec 01:34:17 GMT 2026
+Exit status: 0
+
+===== Task 8 =====
+Part 3 started
+Array task: 8
+Job ID: 145258[8].pbs-8
+Start time: Thu 10 Dec 01:21:53 GMT 2026
+All basic spatial model tests passed.
+Task: 8 
+Condition: 50_Gradual 
+Replicates: 11 - 20 
+Running condition 50_Gradual - replicate 11 - seed 1011 
+Running condition 50_Gradual - replicate 12 - seed 1012 
+Running condition 50_Gradual - replicate 13 - seed 1013 
+Running condition 50_Gradual - replicate 14 - seed 1014 
+Running condition 50_Gradual - replicate 15 - seed 1015 
+Running condition 50_Gradual - replicate 16 - seed 1016 
+Running condition 50_Gradual - replicate 17 - seed 1017 
+Running condition 50_Gradual - replicate 18 - seed 1018 
+Running condition 50_Gradual - replicate 19 - seed 1019 
+Running condition 50_Gradual - replicate 20 - seed 1020 
+Saved: RDA/part3_batch_08.rds 
+Completed task: 8 
+End time: Thu 10 Dec 01:24:54 GMT 2026
+Exit status: 0
+
+===== Task 9 =====
+Part 3 started
+Array task: 9
+Job ID: 145258[9].pbs-8
+Start time: Thu 10 Dec 01:23:47 GMT 2026
+All basic spatial model tests passed.
+Task: 9 
+Condition: 50_Abrupt 
+Replicates: 1 - 10 
+Running condition 50_Abrupt - replicate 1 - seed 1001 
+Running condition 50_Abrupt - replicate 2 - seed 1002 
+Running condition 50_Abrupt - replicate 3 - seed 1003 
+Running condition 50_Abrupt - replicate 4 - seed 1004 
+Running condition 50_Abrupt - replicate 5 - seed 1005 
+Running condition 50_Abrupt - replicate 6 - seed 1006 
+Running condition 50_Abrupt - replicate 7 - seed 1007 
+Running condition 50_Abrupt - replicate 8 - seed 1008 
+Running condition 50_Abrupt - replicate 9 - seed 1009 
+Running condition 50_Abrupt - replicate 10 - seed 1010 
+Saved: RDA/part3_batch_09.rds 
+Completed task: 9 
+End time: Thu 10 Dec 01:27:35 GMT 2026
+Exit status: 0
+
+===== Task 10 =====
+Part 3 started
+Array task: 10
+Job ID: 145258[10].pbs-8
+Start time: Thu 10 Dec 01:23:22 GMT 2026
+All basic spatial model tests passed.
+Task: 10 
+Condition: 50_Abrupt 
+Replicates: 11 - 20 
+Running condition 50_Abrupt - replicate 11 - seed 1011 
+Running condition 50_Abrupt - replicate 12 - seed 1012 
+Running condition 50_Abrupt - replicate 13 - seed 1013 
+Running condition 50_Abrupt - replicate 14 - seed 1014 
+Running condition 50_Abrupt - replicate 15 - seed 1015 
+Running condition 50_Abrupt - replicate 16 - seed 1016 
+Running condition 50_Abrupt - replicate 17 - seed 1017 
+Running condition 50_Abrupt - replicate 18 - seed 1018 
+Running condition 50_Abrupt - replicate 19 - seed 1019 
+Running condition 50_Abrupt - replicate 20 - seed 1020 
+Saved: RDA/part3_batch_10.rds 
+Completed task: 10 
+End time: Thu 10 Dec 01:26:25 GMT 2026
+Exit status: 0
+
+===== Task 11 =====
+Part 3 started
+Array task: 11
+Job ID: 145258[11].pbs-8
+Start time: Thu 10 Dec 01:26:33 GMT 2026
+All basic spatial model tests passed.
+Task: 11 
+Condition: 25_Gradual 
+Replicates: 1 - 10 
+Running condition 25_Gradual - replicate 1 - seed 1001 
+Running condition 25_Gradual - replicate 2 - seed 1002 
+Running condition 25_Gradual - replicate 3 - seed 1003 
+Running condition 25_Gradual - replicate 4 - seed 1004 
+Running condition 25_Gradual - replicate 5 - seed 1005 
+Running condition 25_Gradual - replicate 6 - seed 1006 
+Running condition 25_Gradual - replicate 7 - seed 1007 
+Running condition 25_Gradual - replicate 8 - seed 1008 
+Running condition 25_Gradual - replicate 9 - seed 1009 
+Running condition 25_Gradual - replicate 10 - seed 1010 
+Saved: RDA/part3_batch_11.rds 
+Completed task: 11 
+End time: Thu 10 Dec 01:31:56 GMT 2026
+Exit status: 0
+
+===== Task 12 =====
+Part 3 started
+Array task: 12
+Job ID: 145258[12].pbs-8
+Start time: Thu 10 Dec 01:27:52 GMT 2026
+All basic spatial model tests passed.
+Task: 12 
+Condition: 25_Gradual 
+Replicates: 11 - 20 
+Running condition 25_Gradual - replicate 11 - seed 1011 
+Running condition 25_Gradual - replicate 12 - seed 1012 
+Running condition 25_Gradual - replicate 13 - seed 1013 
+Running condition 25_Gradual - replicate 14 - seed 1014 
+Running condition 25_Gradual - replicate 15 - seed 1015 
+Running condition 25_Gradual - replicate 16 - seed 1016 
+Running condition 25_Gradual - replicate 17 - seed 1017 
+Running condition 25_Gradual - replicate 18 - seed 1018 
+Running condition 25_Gradual - replicate 19 - seed 1019 
+Running condition 25_Gradual - replicate 20 - seed 1020 
+Saved: RDA/part3_batch_12.rds 
+Completed task: 12 
+End time: Thu 10 Dec 01:31:04 GMT 2026
+Exit status: 0
+
+===== Task 13 =====
+Part 3 started
+Array task: 13
+Job ID: 145258[13].pbs-8
+Start time: Thu 10 Dec 01:40:18 GMT 2026
+All basic spatial model tests passed.
+Task: 13 
+Condition: 25_Abrupt 
+Replicates: 1 - 10 
+Running condition 25_Abrupt - replicate 1 - seed 1001 
+Running condition 25_Abrupt - replicate 2 - seed 1002 
+Running condition 25_Abrupt - replicate 3 - seed 1003 
+Running condition 25_Abrupt - replicate 4 - seed 1004 
+Running condition 25_Abrupt - replicate 5 - seed 1005 
+Running condition 25_Abrupt - replicate 6 - seed 1006 
+Running condition 25_Abrupt - replicate 7 - seed 1007 
+Running condition 25_Abrupt - replicate 8 - seed 1008 
+Running condition 25_Abrupt - replicate 9 - seed 1009 
+Running condition 25_Abrupt - replicate 10 - seed 1010 
+Saved: RDA/part3_batch_13.rds 
+Completed task: 13 
+End time: Thu 10 Dec 01:45:55 GMT 2026
+Exit status: 0
+
+===== Task 14 =====
+Part 3 started
+Array task: 14
+Job ID: 145258[14].pbs-8
+Start time: Thu 10 Dec 01:32:49 GMT 2026
+All basic spatial model tests passed.
+Task: 14 
+Condition: 25_Abrupt 
+Replicates: 11 - 20 
+Running condition 25_Abrupt - replicate 11 - seed 1011 
+Running condition 25_Abrupt - replicate 12 - seed 1012 
+Running condition 25_Abrupt - replicate 13 - seed 1013 
+Running condition 25_Abrupt - replicate 14 - seed 1014 
+Running condition 25_Abrupt - replicate 15 - seed 1015 
+Running condition 25_Abrupt - replicate 16 - seed 1016 
+Running condition 25_Abrupt - replicate 17 - seed 1017 
+Running condition 25_Abrupt - replicate 18 - seed 1018 
+Running condition 25_Abrupt - replicate 19 - seed 1019 
+Running condition 25_Abrupt - replicate 20 - seed 1020 
+Saved: RDA/part3_batch_14.rds 
+Completed task: 14 
+End time: Thu 10 Dec 01:38:20 GMT 2026
+Exit status: 0
+

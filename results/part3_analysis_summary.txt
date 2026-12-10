@@ -1,0 +1,208 @@
+PART 3: INTEGRATED ANALYSIS SUMMARY
+===================================
+
+DATA CHECK
+----------
+Number of simulations: 140 
+Number of time-series records: 28140 
+Replicates per condition:
+
+   Control 75_Gradual  75_Abrupt 50_Gradual  50_Abrupt 25_Gradual  25_Abrupt 
+        20         20         20         20         20         20         20 
+
+DESCRIPTIVE STATISTICS
+----------------------
+  condition  n mean_final_richness sd_final_richness mean_extinction_fraction
+    Control 20                5.35             1.927                   0.8475
+ 75_Gradual 20                4.80             1.508                   0.8750
+  75_Abrupt 20                4.65             1.755                   0.8750
+ 50_Gradual 20                4.60             1.635                   0.8850
+  50_Abrupt 20                4.85             1.040                   0.8750
+ 25_Gradual 20                6.60             1.273                   0.9175
+  25_Abrupt 20                7.25             1.333                   0.9200
+ sd_extinction_fraction mean_initial_species_remaining
+                0.05730                           3.05
+                0.04730                           2.50
+                0.04443                           2.50
+                0.05405                           2.30
+                0.04136                           2.50
+                0.04375                           1.65
+                0.04413                           1.60
+
+PAIRED COMPARISONS: EACH TREATMENT AGAINST CONTROL
+--------------------------------------------------
+Positive differences indicate a higher treatment value than Control.
+  condition                             outcome
+ 75_Gradual                      final_richness
+ 75_Gradual initial_species_extinction_fraction
+  75_Abrupt                      final_richness
+  75_Abrupt initial_species_extinction_fraction
+ 50_Gradual                      final_richness
+ 50_Gradual initial_species_extinction_fraction
+  50_Abrupt                      final_richness
+  50_Abrupt initial_species_extinction_fraction
+ 25_Gradual                      final_richness
+ 25_Gradual initial_species_extinction_fraction
+  25_Abrupt                      final_richness
+  25_Abrupt initial_species_extinction_fraction
+ mean_difference_treatment_minus_control    p_value adjusted_p_BH
+                                 -0.5500 3.4953e-01    0.37882032
+                                  0.0275 1.4952e-01    0.17160292
+                                 -0.7000 3.2476e-01    0.37882032
+                                  0.0275 1.7160e-01    0.17160292
+                                 -0.7500 2.6172e-01    0.37882032
+                                  0.0375 7.3916e-02    0.14783158
+                                 -0.5000 3.7882e-01    0.37882032
+                                  0.0275 1.1831e-01    0.17160292
+                                  1.2500 3.2614e-02    0.09784202
+                                  0.0700 1.3460e-04    0.00040381
+                                  1.9000 2.3798e-03    0.01427865
+                                  0.0725 9.4193e-05    0.00040381
+
+PAIRED COMPARISONS: ABRUPT VERSUS GRADUAL LOSS
+----------------------------------------------
+Positive differences indicate a higher Abrupt value than Gradual.
+ target_remaining                             outcome
+             0.75                      final_richness
+             0.75 initial_species_extinction_fraction
+             0.50                      final_richness
+             0.50 initial_species_extinction_fraction
+             0.25                      final_richness
+             0.25 initial_species_extinction_fraction
+ mean_difference_abrupt_minus_gradual    p_value adjusted_p_BH
+                           -1.500e-01 0.69658919     0.6965892
+                           -7.841e-18 1.00000000     1.0000000
+                            2.500e-01 0.42513299     0.6376995
+                           -1.000e-02 0.49364259     1.0000000
+                            6.500e-01 0.00096055     0.0028817
+                            2.500e-03 0.81538993     1.0000000
+
+FACTORIAL ANOVA: FINAL SPECIES RICHNESS
+---------------------------------------
+                 Df Sum Sq Mean Sq F value   Pr(>F)    
+extent            2 129.07   64.53  36.778 1.48e-12 ***
+loss_type         1   1.88    1.88   1.069  0.30389    
+replicate        19  70.96    3.73   2.128  0.00899 ** 
+extent:loss_type  2   3.20    1.60   0.912  0.40526    
+Residuals        95 166.69    1.75                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+FACTORIAL ANOVA: INITIAL-SPECIES EXTINCTION FRACTION
+----------------------------------------------------
+                 Df  Sum Sq  Mean Sq F value   Pr(>F)    
+extent            2 0.04587 0.022937  11.263 4.08e-05 ***
+loss_type         1 0.00019 0.000188   0.092    0.762    
+replicate        19 0.04790 0.002521   1.238    0.245    
+extent:loss_type  2 0.00087 0.000437   0.215    0.807    
+Residuals        95 0.19348 0.002037                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+LINEAR MODEL DETAILS: FINAL SPECIES RICHNESS
+--------------------------------------------
+                 Df Sum Sq Mean Sq F value   Pr(>F)    
+extent            2 129.07   64.53  36.778 1.48e-12 ***
+loss_type         1   1.88    1.88   1.069  0.30389    
+replicate        19  70.96    3.73   2.128  0.00899 ** 
+extent:loss_type  2   3.20    1.60   0.912  0.40526    
+Residuals        95 166.69    1.75                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+LINEAR MODEL DETAILS: INITIAL-SPECIES EXTINCTION FRACTION
+---------------------------------------------------------
+                 Df  Sum Sq  Mean Sq F value   Pr(>F)    
+extent            2 0.04587 0.022937  11.263 4.08e-05 ***
+loss_type         1 0.00019 0.000188   0.092    0.762    
+replicate        19 0.04790 0.002521   1.238    0.245    
+extent:loss_type  2 0.00087 0.000437   0.215    0.807    
+Residuals        95 0.19348 0.002037                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+TIME-SERIES MEANS AT SELECTED GENERATIONS
+-----------------------------------------
+ generation  condition species_richness initial_species_extinction_fraction
+          0  25_Abrupt            20.00                              0.0000
+          0 25_Gradual            20.00                              0.0000
+          0  50_Abrupt            20.00                              0.0000
+          0 50_Gradual            20.00                              0.0000
+          0  75_Abrupt            20.00                              0.0000
+          0 75_Gradual            20.00                              0.0000
+          0    Control            20.00                              0.0000
+        100  25_Abrupt             6.20                              0.8275
+        100 25_Gradual             4.00                              0.8550
+        100  50_Abrupt             5.90                              0.7925
+        100 50_Gradual             6.30                              0.7875
+        100  75_Abrupt             6.10                              0.7725
+        100 75_Gradual             6.85                              0.7700
+        100    Control             7.50                              0.7300
+        150  25_Abrupt             7.00                              0.8700
+        150 25_Gradual             5.70                              0.8925
+        150  50_Abrupt             5.35                              0.8450
+        150 50_Gradual             4.75                              0.8525
+        150  75_Abrupt             5.55                              0.8375
+        150 75_Gradual             5.50                              0.8275
+        150    Control             6.05                              0.8100
+        200  25_Abrupt             7.25                              0.9200
+        200 25_Gradual             6.60                              0.9175
+        200  50_Abrupt             4.85                              0.8750
+        200 50_Gradual             4.60                              0.8850
+        200  75_Abrupt             4.65                              0.8750
+        200 75_Gradual             4.80                              0.8750
+        200    Control             5.35                              0.8475
+         50  25_Abrupt            11.40                              0.5300
+         50 25_Gradual            11.40                              0.5300
+         50  50_Abrupt            11.40                              0.5300
+         50 50_Gradual            11.40                              0.5300
+         50  75_Abrupt            11.40                              0.5300
+         50 75_Gradual            11.40                              0.5300
+         50    Control            11.40                              0.5300
+ richness_se extinction_se
+      0.0000      0.000000
+      0.0000      0.000000
+      0.0000      0.000000
+      0.0000      0.000000
+      0.0000      0.000000
+      0.0000      0.000000
+      0.0000      0.000000
+      0.2248      0.009917
+      0.3325      0.011413
+      0.2606      0.009087
+      0.4110      0.013512
+      0.2800      0.010560
+      0.3789      0.011121
+      0.5306      0.013765
+      0.3078      0.013278
+      0.3253      0.009087
+      0.3015      0.009528
+      0.3545      0.010560
+      0.4070      0.009511
+      0.3285      0.010560
+      0.4070      0.012354
+      0.2980      0.009868
+      0.2847      0.009784
+      0.2325      0.009248
+      0.3656      0.012085
+      0.3925      0.009934
+      0.3372      0.010576
+      0.4309      0.012812
+      0.5047      0.021275
+      0.5047      0.021275
+      0.5047      0.021275
+      0.5047      0.021275
+      0.5047      0.021275
+      0.5047      0.021275
+      0.5047      0.021275
+
+NOTES ON INTERPRETATION
+-----------------------
+- Final species richness includes species introduced by speciation.
+- Initial-species extinction fraction measures the loss of species
+  present at the beginning of the simulation.
+- These two outcomes describe different aspects of community change.
+- Paired tests use replicate number to match simulations across
+  conditions. P-values are adjusted using the Benjamini-Hochberg method.
+- ANOVA excludes Control and tests habitat extent, loss type,
+  their interaction, and replicate as a blocking factor.

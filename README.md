@@ -158,3 +158,36 @@ All basic model tests passed. A small gradual habitat-loss simulation was also c
 - Run repeated simulations under different habitat-loss conditions.
 - Analyse the results and produce figures for the report.
 I use AI to refine the code and write the README.
+
+# 12.10 part three
+
+Today, I completed the main simulations and analysis for Part 3.
+
+I first transferred the project files to the Imperial HPC system and prepared the PBS submission script. I submitted the simulations as an array job with 14 tasks and monitored the jobs until all tasks completed successfully.
+
+The simulation results were saved as separate RDA files and then combined for further analysis. In total, 140 simulations were completed across the seven experimental conditions.
+
+I also analysed the results, focusing on species richness and extinction dynamics under different levels and rates of habitat loss. I produced summary tables and a four-panel figure to compare the different treatments.
+
+## Files and outputs
+
+- `code/part3_model.R`: Main spatial ecological model.
+- `code/part3_hpc_run.R`: Script for running simulations on HPC.
+- `code/part3_analysis.R`: Analysis of simulation results.
+- `code/part3_conceptual_diagram.R`: Script for producing the conceptual diagram.
+- `part3_submit.pbs`: PBS script for submitting the simulations.
+- `RDA/`: Simulation data and combined results.
+- `results/part3_all_summary.csv`: Summary of simulation results.
+- `results/part3_all_timeseries.csv`: Time-series data from all simulations.
+- `results/part3_analysis_summary.txt`: Summary of statistical analysis.
+- `results/part3_conceptual_diagram.pdf`: Conceptual diagram of the model.
+- `results/part3_final_figure.pdf`: Final four-panel results figure.
+- `results/Part 3.docx`: Part 3 report.
+
+## Next steps
+
+- Check the final report, figures and references.
+- Check that the README and development diary are complete.
+- Make sure the required code, data and HPC output files are included in the project.
+
+AI was used to help with HPC troubleshooting, code organisation, data analysis and report writing.
