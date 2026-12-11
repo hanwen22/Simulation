@@ -11,8 +11,6 @@ module load R/4.5.2-gfbf-2025b
 
 mkdir -p HPC_logs RDA results
 
-LOG_FILE="HPC_logs/part3_${PBS_ARRAY_INDEX}_${PBS_JOBID}.log"
-exec > "$LOG_FILE" 2>&1
 
 echo "Part 3 started"
 echo "Array task: $PBS_ARRAY_INDEX"

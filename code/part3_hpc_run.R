@@ -100,9 +100,9 @@ batch_result <- list(
   summary = batch_summary
 )
 
-output_file <- sprintf("RDA/part3_batch_%02d.rds", task_id)
+output_file <- sprintf("RDA/part3_batch_%02d.RDA", task_id)
 
-saveRDS(batch_result, output_file)
+save(batch_result, file = output_file)
 
 write.csv(
   batch_timeseries,

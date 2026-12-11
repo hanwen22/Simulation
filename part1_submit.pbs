@@ -1,0 +1,14 @@
+#!/bin/bash
+#PBS -N Part1PanelB
+#PBS -l select=1:ncpus=1:mem=2gb
+#PBS -l walltime=02:00:00
+#PBS -J 1-20
+
+cd "$PBS_O_WORKDIR" || exit 1
+
+module load tools/prod
+module load R/4.5.2-gfbf-2025b
+
+mkdir -p RDA
+
+Rscript --vanilla code/part1_panelB.R

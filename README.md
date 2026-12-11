@@ -191,3 +191,12 @@ I also analysed the results, focusing on species richness and extinction dynamic
 - Make sure the required code, data and HPC output files are included in the project.
 
 AI was used to help with HPC troubleshooting, code organisation, data analysis and report writing.
+
+# 12.11 final
+Today, I reviewed and corrected multiple file references and output settings in the second and third sections.
+
+For the second section, I corrected the source file references in the final chart script. Now the script points to the existing part2_neutral_model.R file instead of the missing Panel A script.
+
+For the third section, I updated the HPC simulation script to save the batch results in the .RDA format, which is consistent with the existing simulation output files. At the same time, I also modified the PBS submission script, removing the redirection of the .log file output, so that PBS can manage the standard output (.o) and error output (.e) files. I also converted the previous part three docx file to a pdf file.
+
+AI Assistance: AI assisted in identifying incorrect file references, reviewed HPC output settings, and checked the organizational structure of the analysis workflow.

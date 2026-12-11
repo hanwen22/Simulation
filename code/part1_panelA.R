@@ -172,7 +172,7 @@ save(
   stochastic_results,
   initial_sizes,
   simulation_length,
-  file = "part1_panelA_data.RDA"
+  file = "RDA/part1_panelA_data.RDA"
 )
 
 all_values <- c(
@@ -183,7 +183,7 @@ all_values <- c(
 positive_values <- all_values[all_values > 0]
 
 pdf(
-  "part1_panelA.pdf",
+  "results/part1_panelA.pdf",
   width = 9,
   height = 8
 )
